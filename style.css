@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0e0e0e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    margin-bottom: 30px;
+}
+.pricing{
+    text-align: center;
+    max-width: 1000px;
+}
+.pricing h1{
+    font-size: 2.5rem;
+    color: #4ade80;
+    margin-bottom: 10px;
+}
+.pricing p {
+    color: #bbb;
+    margin-bottom: 30px;
+}
+.line {
+    border: none;
+    height: 2px  ;
+    background-color: #4ade80;
+    margin: 15px 0;
+}
+.pricing-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    transition: trasform 0.3s ease;
+    position: relative;
+}
+.card:hover{
+    transform: scale(1.01) translateY(-5px);
+    border :1px solid #4ade80 ;
+}
+
+.card .material-icons{
+    font-size: 40px;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-shadow:0 4px 20px rgba(0, 255, 0, 0.23) ;
+    box-shadow: 0 4px 20px rgba(0, 255, 0, 0.23) ;
+    background-color:lightgreen;
+    border-radius: 50%;
+    filter: opacity(0.8);
+}
+.card h3{
+    font-size: 1.8rem;
+    color: #4ade80;
+    margin-bottom: 10px;
+}
+.price{
+    font-size: 2rem;
+    color: #4ade80;
+}
+.price span{
+    font-size: 0.9rem;
+}
+.desc {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom:10px;
+}
+ul {
+    text-align: left;
+    margin-bottom: 10px;
+    list-style: none;
+}
+ul li {
+    margin: 8px 0;
+}
+ul li.not{
+    color: #888;
+}
+button{
+     background-color: #ccc;
+     color: black;
+     border: none;
+     padding: 10px 20px;
+     border-radius: 8px;
+     font-weight: bold;
+     cursor: pointer;
+     
+}
+button:hover{
+    background-color: #22c55e;
+
+}
+
+.popular .badge{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #4ade80;
+    color: black;
+    font-size: 0.8rem;
+    padding: 4px 8px ;
+    border-radius: 6px;
+}
+.card img {
+    width: 50px;
+    mix-blend-mode: multiply;
+}
+
+.about{
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: left;
+    color: white;
+    flex-wrap: wrap;
+}
+.about .quote {
+    font-style: italic;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #ccc;
+}
+.about .user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.about .user img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.about .user h4{
+    margin: 0;
+    font-size: 1rem;
+    color: #4ade80;
+}
+.about .user .role{
+    margin: 0;
+    font-size: 0.85rem;
+    color: #bbb;
+}
